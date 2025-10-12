@@ -7,6 +7,7 @@ lectures and recitations. Since it is listed as a co-requiste with 6.006, prior 
 programming. To get most out of this material, the learner should either have taken an introductory course in Python or had experience in other languages.
 
 ## My Progress Log
+- [x] Lab 0 audio processing
 - [x] Lab 1 Image processing
 - [ ] Lab 2 Snekoban 
 - [ ] Lab 3 frugal maps (Half-way, deferred)
